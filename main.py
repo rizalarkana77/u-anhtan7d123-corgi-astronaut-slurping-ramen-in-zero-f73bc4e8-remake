@@ -80,7 +80,7 @@ def main() -> int:
         return 1
     size = dest.stat().st_size
     print(f"entry.png written: 1024x1024, {size} bytes -> {dest}")
-    print("one noodle, one orbit, zero gravity: lunch is in orbit")
+    print("orbit stable: one noodle ring, five topping moons, zero gravity")
     return 0
 
 
